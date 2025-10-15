@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fresh Fruits Gallery</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #f6d365, #fda085);
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    h1 {
+      margin-top: 30px;
+      font-size: 3rem;
+      color: #fff;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+    }
+    .search-container {
+  position: relative;
+  width: 320px;
+  margin: 25px 0;
+}
+
+#searchBar {
+  width: 100%;
+  padding: 10px 40px 10px 15px; /* space on right for icon */
+  border: none;
+  border-radius: 25px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  font-size: 1rem;
+  outline: none;
+}
+
+.search-icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+  font-size: 1.2rem;
+  pointer-events: none; /* so it won’t block typing */
+}
+
+
+    
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 300px);
+      gap: 25px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      margin-bottom: 50px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover; /* ensures same size for all */
+      display: block;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card-content h3 {
+      margin: 0 0 10px 0;
+      color: #ff6f61;
+      font-size: 1.3rem;
+    }
+
+    .card-content p {
+      margin: 0;
+      font-size: 0.9rem;
+      line-height: 1.4rem;
+      color: #555;
+    }
+
+    @media (max-width: 1000px) {
+      .gallery {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🍎 Fresh Fruits Gallery</h1>
+  <div class="search-container">
+  <input type="text" id="searchBar" placeholder="Search fruits...">
+  <span class="search-icon">🔍</span>
+</div>
+
+
+  
+
+  <div class="gallery" id="gallery">
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbeNxFiqKo4H87EK20n8onfmR3aZToiuKtEQ&s" alt="Apple">
+      <div class="card-content">
+        <h3>Apple</h3>
+        <p>Crisp and sweet, apples are rich in fiber and vitamin C. They are perfect for healthy snacking.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQtRe6ytaWFusBw2BrWuoO_czdTBHLbvngRA&s" alt="Banana">
+      <div class="card-content">
+        <h3>Banana</h3>
+        <p>Soft and creamy, bananas are full of potassium and provide instant energy to the body.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Orange-Fruit-Pieces.jpg" alt="Orange">
+      <div class="card-content">
+        <h3>Orange</h3>
+        <p>Juicy and tangy, oranges are packed with vitamin C and help boost your immune system.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://static.wikia.nocookie.net/fruit/images/a/a1/Download_%286%29.jpg/revision/latest?cb=20250214145209" alt="Grapes">
+      <div class="card-content">
+        <h3>Grapes</h3>
+        <p>These bite-sized fruits are bursting with antioxidants and natural sweetness, perfect for snacking.</p>
+      </div>
+    </div>
+
+    <div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS10f8cKJgxTh3XFlvElLCuKxRs9CMmRjgrA&s" alt="Strawberry">
+<div class="card-content">
+<h3>Strawberry</h3>
+<p>Bright red and juicy, strawberries are rich in vitamin C and add flavor to desserts</p>
+      
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://img.freepik.com/premium-photo/mango-fruit-isolated-white-background_489827-1161.jpg" alt="Mango">
+      <div class="card-content">
+        <h3>Mango</h3>
+        <p>Known as the king of fruits, mangoes are sweet, aromatic, and full of antioxidants.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://thumbs.dreamstime.com/b/watermelon-13177659.jpg" alt="Watermelon">
+      <div class="card-content">
+        <h3>Watermelon</h3>
+        <p>Refreshing and hydrating, watermelons are over 90% water and perfect for summer days.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://thumbs.dreamstime.com/b/peach-isolated-white-background-png-peach-isolated-white-background-png-343674933.jpg" alt="Peach">
+      <div class="card-content">
+        <h3>Peach</h3>
+        <p>Soft and juicy, peaches are rich in fiber and vitamins and have a delicate sweetness.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://www.jiomart.com/images/product/original/590000069/papaya-normal-1-5-kg-product-images-o590000069-p590000069-1-202409171903.jpg?im=Resize=(420,420)" alt="PaPaya">
+      <div class="card-content">
+        <h3>Papaya</h3>
+        <p>Sweet and tropical, papayas are full of digestive enzymes and support a healthy body.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const searchBar = document.getElementById('searchBar');
+    const cards = document.querySelectorAll('.card');
+
+    searchBar.addEventListener('keyup', () => {
+      const query = searchBar.value.toLowerCase();
+      cards.forEach(card => {
+        const fruitName = card.querySelector('h3').textContent.toLowerCase();
+        card.style.display = fruitName.includes(query) ? 'block' : 'none';
+      });
+    });
+  </script>
+
+</body>
+</html>
